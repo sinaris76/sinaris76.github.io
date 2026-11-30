@@ -119,6 +119,14 @@ ninja.data = [{
         window.open("https://arxiv.org/abs/2611.13366", "_blank");
       },
     },{
+      id: "pub-learning-by-co-constructing-with-stupid-but-useful-generative-ai",
+      title: "Learning by Co-constructing with Stupid (but Useful) Generative AI",
+      description: "2026",
+      section: "Publications",
+      handler: () => {
+        window.open("/publications/", "_blank");
+      },
+    },{
       id: "pub-turtle-like-geometry-learning-how-humans-and-machines-differ-in-learning-turtle-geometry",
       title: "Turtle-like geometry learning: How humans and machines differ in learning Turtle geometry",
       description: "2024",
