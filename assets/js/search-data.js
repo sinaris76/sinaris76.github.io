@@ -111,6 +111,14 @@ ninja.data = [{
         window.open("/publications/", "_blank");
       },
     },{
+      id: "pub-mapping-instructors-attitudes-towards-cheating-with-ai-an-exploratory-analysis-using-forum-analysis",
+      title: "Mapping Instructors&#39; Attitudes Towards Cheating with AI: An Exploratory Analysis Using Forum Analysis...",
+      description: "2026",
+      section: "Publications",
+      handler: () => {
+        window.open("https://arxiv.org/abs/2611.13366", "_blank");
+      },
+    },{
       id: "pub-turtle-like-geometry-learning-how-humans-and-machines-differ-in-learning-turtle-geometry",
       title: "Turtle-like geometry learning: How humans and machines differ in learning Turtle geometry",
       description: "2024",
